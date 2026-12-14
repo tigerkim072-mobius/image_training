@@ -1,0 +1,6 @@
+path: ./dataset
+train: images/train
+val: images/val
+
+nc: 2  # 탐지할 클래스 개수
+names: ['person', 'car']  # 클래스 이름
